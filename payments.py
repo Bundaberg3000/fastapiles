@@ -17,7 +17,7 @@ payments = {
     4: Payment(invoicenr=3, bedrag=122.89, status="mislukt"),
 }
 
-@router.get("/")
+@router.get("")
 def get_payments():
     return payments
 

@@ -19,7 +19,7 @@ orders = {
     5: Order(klantnr=1, items=[5, 7, 7], prijs=45.89),
 }
 
-@router.get("/")
+@router.get("")
 def get_orders():
     return orders
 

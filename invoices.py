@@ -19,7 +19,7 @@ invoices = {
     5: Invoice(date="2026-11-28", bedrag=45.89, status="open", klantnr=1, ordernr=5),
 }
 
-@router.get("/")
+@router.get("")
 def get_invoices():
     return invoices
 

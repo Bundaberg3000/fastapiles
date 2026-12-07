@@ -20,7 +20,7 @@ shopping_carts = {
     4: ShoppingCart(items=[], klantnr=4, prijs=0.00),
 }
 
-@router.get("/")
+@router.get("")
 def get_shopping_carts():
     return shopping_carts
 

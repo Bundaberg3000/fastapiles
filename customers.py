@@ -22,7 +22,7 @@ customers = {
     5: Customer(name="Daan Visser", email="daan.visser@example.com", adres="Stratumseind 21, 5611 ET Eindhoven"),
 }
 
-@router.get("/")
+@router.get("")
 def show_customers():
     return customers
 

@@ -20,7 +20,7 @@ products = {
     8: Product(name="Ergonomische bureaustoel", category="Meubels"),
 }
 
-@router.get("/")
+@router.get("")
 def get_products():
     return products
 
